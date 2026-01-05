@@ -1,0 +1,1475 @@
+
+==Playing with random_player==
+2022年02月 8日 16:51:07
+=====Round 1=====
+Black:TA White:You
+Clean up...
+Start Playing...
+Black makes move...
+----------
+          
+          
+          
+        X 
+          
+----------
+
+White makes move...
+----------
+          
+          
+          
+      O X 
+          
+----------
+
+Black makes move...
+----------
+          
+          
+        X 
+      O X 
+          
+----------
+
+White makes move...
+----------
+          
+      O   
+        X 
+      O X 
+          
+----------
+
+Black makes move...
+----------
+          
+      O X 
+        X 
+      O X 
+          
+----------
+
+White makes move...
+----------
+          
+      O X 
+        X 
+      O X 
+  O       
+----------
+
+Black makes move...
+----------
+          
+      O X 
+        X 
+    X O X 
+  O       
+----------
+
+White makes move...
+----------
+          
+      O X 
+  O     X 
+    X O X 
+  O       
+----------
+
+Black makes move...
+----------
+  X       
+      O X 
+  O     X 
+    X O X 
+  O       
+----------
+
+White makes move...
+----------
+  X       
+      O X 
+  O O   X 
+    X O X 
+  O       
+----------
+
+Black makes move...
+----------
+  X       
+      O X 
+  O O   X 
+  X X O X 
+  O       
+----------
+
+White makes move...
+----------
+  X       
+      O X 
+  O O   X 
+  X X O X 
+O O       
+----------
+
+Black makes move...
+----------
+  X       
+      O X 
+  O O   X 
+  X X O X 
+O O X     
+----------
+
+White makes move...
+----------
+  X     O 
+      O X 
+  O O   X 
+  X X O X 
+O O X     
+----------
+
+Black makes move...
+----------
+  X X   O 
+      O X 
+  O O   X 
+  X X O X 
+O O X     
+----------
+
+White makes move...
+----------
+  X X   O 
+      O X 
+  O O   X 
+  X X O X 
+O O X   O 
+----------
+
+Black makes move...
+----------
+  X X X   
+      O X 
+  O O   X 
+  X X O X 
+O O X   O 
+----------
+
+White makes move...
+----------
+  X X X   
+      O X 
+  O O   X 
+O X X O X 
+O O X   O 
+----------
+
+Black makes move...
+----------
+X X X X   
+      O X 
+  O O   X 
+O X X O X 
+O O X   O 
+----------
+
+White makes move...
+----------
+X X X X   
+      O X 
+  O O   X 
+O     O X 
+O O   O O 
+----------
+
+Black makes move...
+----------
+X X X X   
+X     O X 
+  O O   X 
+O     O X 
+O O   O O 
+----------
+
+White makes move...
+----------
+X X X X   
+X     O X 
+  O O O X 
+O     O X 
+O O   O O 
+----------
+
+Black makes move...
+----------
+X X X X   
+X     O X 
+X O O O X 
+O     O X 
+O O   O O 
+----------
+
+White makes move...
+----------
+X X X X   
+X     O X 
+X O O O X 
+O O   O X 
+O O   O O 
+----------
+
+Game end.
+The winner is O, black score 9 white score 11
+White(You) win!
+=====Round 2=====
+Clean up...
+Start Playing...
+Black makes move...
+----------
+          
+          
+      X   
+          
+          
+----------
+
+White makes move...
+----------
+        O 
+          
+      X   
+          
+          
+----------
+
+Black makes move...
+----------
+        O 
+    X     
+      X   
+          
+          
+----------
+
+White makes move...
+----------
+        O 
+    X     
+      X   
+          
+        O 
+----------
+
+Black makes move...
+----------
+        O 
+    X     
+      X   
+X         
+        O 
+----------
+
+White makes move...
+----------
+    O   O 
+    X     
+      X   
+X         
+        O 
+----------
+
+Black makes move...
+----------
+    O   O 
+    X     
+    X X   
+X         
+        O 
+----------
+
+White makes move...
+----------
+    O   O 
+    X     
+O   X X   
+X         
+        O 
+----------
+
+Black makes move...
+----------
+    O   O 
+    X     
+O   X X   
+X     X   
+        O 
+----------
+
+White makes move...
+----------
+    O   O 
+    X O   
+O   X X   
+X     X   
+        O 
+----------
+
+Black makes move...
+----------
+    O   O 
+    X O   
+O   X X   
+X     X   
+X       O 
+----------
+
+White makes move...
+----------
+    O   O 
+    X O   
+O   X X   
+X     X   
+X O     O 
+----------
+
+Black makes move...
+----------
+    O   O 
+    X O   
+O   X X   
+X     X   
+X O   X O 
+----------
+
+White makes move...
+----------
+    O   O 
+    X O   
+O   X X   
+  O   X   
+  O   X O 
+----------
+
+Black makes move...
+----------
+    O   O 
+  X X O   
+O   X X   
+  O   X   
+  O   X O 
+----------
+
+White makes move...
+----------
+    O   O 
+  X X O   
+O   X X   
+  O   X   
+  O O X O 
+----------
+
+Black makes move...
+----------
+  X O   O 
+  X X O   
+O   X X   
+  O   X   
+  O O X O 
+----------
+
+White makes move...
+----------
+  X O   O 
+  X X O   
+O   X X   
+  O   X O 
+  O O X O 
+----------
+
+Black makes move...
+----------
+X X O   O 
+  X X O   
+O   X X   
+  O   X O 
+  O O X O 
+----------
+
+White makes move...
+----------
+X X O O O 
+  X X O   
+O   X X   
+  O   X O 
+  O O X O 
+----------
+
+Black makes move...
+----------
+X X       
+  X X   X 
+O   X X   
+  O   X O 
+  O O X O 
+----------
+
+White makes move...
+----------
+X X       
+O X X   X 
+O   X X   
+  O   X O 
+  O O X O 
+----------
+
+Black makes move...
+----------
+X X   X   
+O X X   X 
+O   X X   
+  O   X O 
+  O O X O 
+----------
+
+White makes move...
+----------
+X X   X   
+O X X   X 
+O   X X   
+  O   X O 
+O O O X O 
+----------
+
+Game end.
+The winner is O, black score 10 white score 8
+Black(You) lose.
+=====Round 3=====
+Black:TA White:You
+Clean up...
+Start Playing...
+Black makes move...
+----------
+          
+X         
+          
+          
+          
+----------
+
+White makes move...
+----------
+      O   
+X         
+          
+          
+          
+----------
+
+Black makes move...
+----------
+      O   
+X         
+          
+      X   
+          
+----------
+
+White makes move...
+----------
+      O   
+X       O 
+          
+      X   
+          
+----------
+
+Black makes move...
+----------
+      O   
+X       O 
+X         
+      X   
+          
+----------
+
+White makes move...
+----------
+      O   
+X       O 
+X   O     
+      X   
+          
+----------
+
+Black makes move...
+----------
+      O   
+X       O 
+X   O     
+      X   
+  X       
+----------
+
+White makes move...
+----------
+      O   
+X       O 
+X   O     
+    O X   
+  X       
+----------
+
+Black makes move...
+----------
+      O   
+X     X O 
+X   O     
+    O X   
+  X       
+----------
+
+White makes move...
+----------
+      O   
+X   O X O 
+X   O     
+    O X   
+  X       
+----------
+
+Black makes move...
+----------
+      O   
+X   O X O 
+X   O     
+  X O X   
+  X       
+----------
+
+White makes move...
+----------
+    O O   
+X   O X O 
+X   O     
+  X O X   
+  X       
+----------
+
+Black makes move...
+----------
+    O O   
+X   O X O 
+X   O     
+  X O X X 
+  X       
+----------
+
+White makes move...
+----------
+  O O O   
+X   O X O 
+X   O     
+  X O X X 
+  X       
+----------
+
+Black makes move...
+----------
+  O O O   
+X   O X O 
+X   O     
+X X O X X 
+  X       
+----------
+
+White makes move...
+----------
+  O O O   
+X O O X O 
+X   O     
+X X O X X 
+  X       
+----------
+
+Black makes move...
+----------
+  O O O   
+X O O X O 
+X   O X   
+X X O X X 
+  X       
+----------
+
+White makes move...
+----------
+  O O O   
+X O O X O 
+X   O X O 
+X X O X X 
+  X       
+----------
+
+Black makes move...
+----------
+X O O O   
+X O O X O 
+X   O X O 
+X X O X X 
+  X       
+----------
+
+White makes move...
+----------
+X O O O O 
+X O O X O 
+X   O X O 
+X X O X X 
+  X       
+----------
+
+Black makes move...
+----------
+X O O O O 
+X O O X O 
+X   O X O 
+X X O X X 
+  X X     
+----------
+
+White makes move...
+----------
+X O O O O 
+X O O X O 
+X   O X O 
+X X O X X 
+  X X   O 
+----------
+
+Black makes move...
+----------
+X O O O O 
+X O O X O 
+X   O X O 
+X X O X X 
+X X X   O 
+----------
+
+White makes move...
+----------
+X O O O O 
+X O O   O 
+X   O   O 
+X X O     
+X X X O O 
+----------
+
+Game end.
+The winner is O, black score 8 white score 12
+White(You) win!
+=====Round 4=====
+Clean up...
+Start Playing...
+Black makes move...
+----------
+          
+  X       
+          
+          
+          
+----------
+
+White makes move...
+----------
+          
+  X O     
+          
+          
+          
+----------
+
+Black makes move...
+----------
+          
+  X O     
+          
+  X       
+          
+----------
+
+White makes move...
+----------
+          
+  X O     
+      O   
+  X       
+          
+----------
+
+Black makes move...
+----------
+          
+  X O     
+X     O   
+  X       
+          
+----------
+
+White makes move...
+----------
+          
+O X O     
+X     O   
+  X       
+          
+----------
+
+Black makes move...
+----------
+          
+O X O     
+X     O   
+  X   X   
+          
+----------
+
+White makes move...
+----------
+          
+O X O     
+X     O   
+  X   X   
+  O       
+----------
+
+Black makes move...
+----------
+          
+O X O X   
+X     O   
+  X   X   
+  O       
+----------
+
+White makes move...
+----------
+          
+O X O X   
+X     O   
+  X   X O 
+  O       
+----------
+
+Black makes move...
+----------
+      X   
+O X O X   
+X     O   
+  X   X O 
+  O       
+----------
+
+White makes move...
+----------
+  O   X   
+O X O X   
+X     O   
+  X   X O 
+  O       
+----------
+
+Black makes move...
+----------
+  O   X   
+O X O X X 
+X     O   
+  X   X O 
+  O       
+----------
+
+White makes move...
+----------
+  O   X   
+O X O X X 
+X     O   
+  X O X O 
+  O       
+----------
+
+Black makes move...
+----------
+  O   X   
+O X O X X 
+X X   O   
+  X O X O 
+  O       
+----------
+
+White makes move...
+----------
+  O   X   
+O X O X X 
+X X   O   
+  X O   O 
+  O   O   
+----------
+
+Black makes move...
+----------
+  O   X   
+O X O X X 
+X X X O   
+  X O   O 
+  O   O   
+----------
+
+White makes move...
+----------
+O O   X   
+O X O X X 
+X X X O   
+  X O   O 
+  O   O   
+----------
+
+Black makes move...
+----------
+O O   X   
+O X O X X 
+X X X O X 
+  X O   O 
+  O   O   
+----------
+
+White makes move...
+----------
+O O   X   
+O X O X X 
+X X X O X 
+  X O   O 
+O O   O   
+----------
+
+Black makes move...
+----------
+O O   X   
+O X O X X 
+X X X   X 
+  X O X O 
+O O   O   
+----------
+
+White makes move...
+----------
+O O   X   
+O X O X X 
+X X X   X 
+O X O X O 
+O O   O   
+----------
+
+Black makes move...
+----------
+    X X   
+  X   X X 
+X X X   X 
+O X O X O 
+O O   O   
+----------
+
+White makes move...
+----------
+  O X X   
+  X   X X 
+X X X   X 
+O X O X O 
+O O   O   
+----------
+
+Game end.
+The winner is X, black score 11 white score 7
+Black(You) win!
+=====Summary=====
+You play as Black Player | Win: 1 | Lose: 1 | Tie: 0
+You play as White Player | Win: 2 | Lose: 0 | Tie: 0
+
+==Playing with random_player==
+Mon Jan 5 11:09:51 2026
+=====Round 1=====
+Black:TA White:You
+Clean up...
+Start Playing...
+Black makes move...
+----------
+          
+          
+      X   
+          
+          
+----------
+
+White makes move...
+----------
+          
+          
+      X   
+O         
+          
+----------
+
+Black makes move...
+----------
+          
+          
+      X   
+O X       
+          
+----------
+
+White makes move...
+----------
+          
+        O 
+      X   
+O X       
+          
+----------
+
+Black makes move...
+----------
+          
+        O 
+      X   
+O X       
+        X 
+----------
+
+White makes move...
+----------
+  O       
+        O 
+      X   
+O X       
+        X 
+----------
+
+Black makes move...
+----------
+  O X     
+        O 
+      X   
+O X       
+        X 
+----------
+
+White makes move...
+----------
+  O X     
+        O 
+      X   
+O X       
+      O X 
+----------
+
+Black makes move...
+----------
+  O X     
+X       O 
+      X   
+O X       
+      O X 
+----------
+
+White makes move...
+----------
+  O X     
+X       O 
+O     X   
+O X       
+      O X 
+----------
+
+Black makes move...
+----------
+  O X     
+X     X O 
+O     X   
+O X       
+      O X 
+----------
+
+White makes move...
+----------
+  O X   O 
+X     X O 
+O     X   
+O X       
+      O X 
+----------
+
+Black makes move...
+----------
+  O X   O 
+X     X O 
+O     X   
+O X X     
+      O X 
+----------
+
+White makes move...
+----------
+O O X   O 
+X     X O 
+O     X   
+O X X     
+      O X 
+----------
+
+Black makes move...
+----------
+O O X   O 
+X     X O 
+O   X X   
+O X X     
+      O X 
+----------
+
+White makes move...
+----------
+O O X   O 
+X     X O 
+O   X X O 
+O X X     
+      O X 
+----------
+
+Black makes move...
+----------
+O O X X O 
+X     X O 
+O   X X O 
+O X X     
+      O X 
+----------
+
+White makes move...
+----------
+O O X X O 
+X     X O 
+O   X X O 
+O X X     
+O     O X 
+----------
+
+Black makes move...
+----------
+O O X X O 
+X     X O 
+O   X X O 
+O X X     
+O X   O X 
+----------
+
+White makes move...
+----------
+O O X X O 
+X     X O 
+O   X X O 
+O X X   O 
+O X   O   
+----------
+
+Black makes move...
+----------
+O O X X O 
+X     X O 
+O   X X O 
+O X X   O 
+O X X O   
+----------
+
+White makes move...
+----------
+O O X X O 
+X   O X O 
+O   X X O 
+O X X   O 
+O X X O   
+----------
+
+Black makes move...
+----------
+    X X O 
+X X   X O 
+O   X X O 
+O X X   O 
+O X X O   
+----------
+
+White makes move...
+----------
+    X X O 
+X X   X O 
+O   X X O 
+O X X O O 
+O X X O   
+----------
+
+Game end.
+The winner is O, black score 11 white score 9
+White(You) win!
+=====Round 2=====
+Clean up...
+Start Playing...
+Black makes move...
+----------
+          
+          
+          
+          
+        X 
+----------
+
+White makes move...
+----------
+          
+          
+          
+  O       
+        X 
+----------
+
+Black makes move...
+----------
+          
+      X   
+          
+  O       
+        X 
+----------
+
+White makes move...
+----------
+          
+      X   
+    O     
+  O       
+        X 
+----------
+
+Black makes move...
+----------
+          
+      X   
+    O     
+  O       
+    X   X 
+----------
+
+White makes move...
+----------
+          
+      X   
+    O     
+  O       
+  O X   X 
+----------
+
+Black makes move...
+----------
+          
+      X   
+    O     
+  O     X 
+  O X   X 
+----------
+
+White makes move...
+----------
+          
+      X   
+    O     
+  O     X 
+O O X   X 
+----------
+
+Black makes move...
+----------
+          
+X     X   
+    O     
+  O     X 
+O O X   X 
+----------
+
+White makes move...
+----------
+          
+X     X   
+    O     
+  O O   X 
+O O X   X 
+----------
+
+Black makes move...
+----------
+          
+X     X   
+  X O     
+  O O   X 
+O O X   X 
+----------
+
+White makes move...
+----------
+          
+X     X   
+  X O     
+  O O   X 
+O O   O X 
+----------
+
+Black makes move...
+----------
+      X   
+X     X   
+  X O     
+  O O   X 
+O O   O X 
+----------
+
+White makes move...
+----------
+  O   X   
+X     X   
+  X O     
+  O O   X 
+O O   O X 
+----------
+
+Black makes move...
+----------
+  O   X   
+X   X X   
+  X O     
+  O O   X 
+O O   O X 
+----------
+
+White makes move...
+----------
+  O   X   
+X O X X   
+  X O     
+  O O   X 
+O O   O X 
+----------
+
+Black makes move...
+----------
+  O   X   
+X O X X   
+  X O     
+X O O   X 
+O O   O X 
+----------
+
+White makes move...
+----------
+  O O X   
+X O X X   
+  X O     
+X O O   X 
+O O   O X 
+----------
+
+Black makes move...
+----------
+  O O X   
+X O X X   
+X X O     
+X O O   X 
+O O   O X 
+----------
+
+White makes move...
+----------
+  O O X   
+X O X X   
+X X O   O 
+X O O   X 
+O O   O X 
+----------
+
+Black makes move...
+----------
+  O O X X 
+X O X X   
+X X O   O 
+X O O   X 
+O O   O X 
+----------
+
+White makes move...
+----------
+O O O X X 
+  O X X   
+    O   O 
+  O O   X 
+O O   O X 
+----------
+
+Black makes move...
+----------
+O O O X X 
+  O X X   
+    O   O 
+X O O   X 
+O O   O X 
+----------
+
+White makes move...
+----------
+O O O X X 
+  O X X   
+    O   O 
+X O O O   
+O O   O   
+----------
+
+Game end.
+The winner is O, black score 5 white score 12
+Black(You) lose.
+=====Round 3=====
+Black:TA White:You
+Clean up...
+Start Playing...
+Black makes move...
+----------
+          
+          
+          
+          
+      X   
+----------
+
+White makes move...
+----------
+          
+          
+          
+  O       
+      X   
+----------
+
+Black makes move...
+----------
+          
+          
+          
+  O   X   
+      X   
+----------
+
+White makes move...
+----------
+          
+O         
+          
+  O   X   
+      X   
+----------
+
+Black makes move...
+----------
+      X   
+O         
+          
+  O   X   
+      X   
+----------
+
+White makes move...
+----------
+      X   
+O   O     
+          
+  O   X   
+      X   
+----------
+
+Black makes move...
+----------
+    X X   
+O   O     
+          
+  O   X   
+      X   
+----------
+
+White makes move...
+----------
+    X X   
+O   O     
+          
+  O   X   
+      X O 
+----------
+
+Black makes move...
+----------
+    X X   
+O X O     
+          
+  O   X   
+      X O 
+----------
+
+White makes move...
+----------
+    X X   
+O X O     
+O         
+  O   X   
+      X O 
+----------
+
+Black makes move...
+----------
+    X X   
+O X O     
+O       X 
+  O   X   
+      X O 
+----------
+
+White makes move...
+----------
+    X X   
+O X O     
+O       X 
+  O   X   
+    O X O 
+----------
+
+Black makes move...
+----------
+    X X   
+O X O     
+O       X 
+  O   X   
+X   O X O 
+----------
+
+White makes move...
+----------
+    X X O 
+O X O     
+O       X 
+  O   X   
+X   O X O 
+----------
+
+Black makes move...
